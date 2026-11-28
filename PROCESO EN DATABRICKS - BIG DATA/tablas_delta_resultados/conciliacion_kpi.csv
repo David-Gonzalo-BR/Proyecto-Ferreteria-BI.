@@ -1,0 +1,12 @@
+Indicador;Power_BI;Databricks;Diferencia;Estado
+Ingresos_Referenciales;1466195.89;1466195.89;0.0;Correcto
+Egresos_Referenciales;914241.29;914241.29;0.0;Correcto
+Balance_Referencial;551954.6;551954.6;0.0;Correcto
+Total_Deficit_Mensual;181520.97;181520.97;0.0;Correcto
+Saldo_Acumulado_Final;551954.6;551954.6;0.0;Correcto
+Ventas_Validas;1570875.08;1570875.08;0.0;Correcto
+Ventas_Pendientes;104679.19;104679.19;0.0;Correcto
+Ventas_Anuladas;53814.19;53814.19;0.0;Correcto
+Numero_Ventas;5760.0;5760.0;0.0;Correcto
+Unidades_Vendidas;70756.0;70756.0;0.0;Correcto
+Stock_Disponible;166182.0;166182.0;0.0;Correcto

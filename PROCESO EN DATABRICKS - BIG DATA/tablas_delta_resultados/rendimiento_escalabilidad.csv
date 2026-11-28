@@ -1,0 +1,4 @@
+Escenario;Factor;Registros_Procesados;Tiempo_Promedio;Tiempo_Minimo;Tiempo_Maximo;Validacion
+N1;1;18833;1.308;1.257;1.371;Correcto
+N2;10;188330;1.18;0.987;1.564;Correcto
+N3;100;1883300;1.06;1.041;1.083;Correcto

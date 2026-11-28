@@ -1,0 +1,29 @@
+{
+  "name": "Proceso_BigData_Ferreteria",
+  "description": "Ejecuta el notebook BigData_Ferreteria_Databricks: ingesta, EDA, limpieza, integración, KPI, conciliación, persistencia en workspace.ferreteria_simple y rendimiento N1/N2/N3.",
+  "max_concurrent_runs": 1,
+  "timeout_seconds": 7200,
+  "tasks": [
+    {
+      "task_key": "proceso_bigdata",
+      "description": "Notebook completo de la solución Big Data",
+      "notebook_task": {
+        "notebook_path": "/Workspace/Users/CORREO_DEL_USUARIO/BigData_Ferreteria_Databricks",
+        "source": "WORKSPACE"
+      },
+      "max_retries": 1,
+      "min_retry_interval_millis": 60000,
+      "retry_on_timeout": false,
+      "timeout_seconds": 3600
+    }
+  ],
+  "email_notifications": {
+    "on_success": ["CORREO_DEL_USUARIO"],
+    "on_failure": ["CORREO_DEL_USUARIO"]
+  },
+  "schedule": {
+    "quartz_cron_expression": "0 0 6 ? * MON",
+    "timezone_id": "America/Lima",
+    "pause_status": "PAUSED"
+  }
+}

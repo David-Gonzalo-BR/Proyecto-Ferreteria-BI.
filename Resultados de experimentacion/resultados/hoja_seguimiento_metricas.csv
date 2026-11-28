@@ -1,0 +1,13 @@
+Codigo_Experimento;Responsable;Solucion;Fecha;Escenario;Configuracion;Repeticion;Metrica;Valor;Unidad;Version_codigo;Equipo_computo;Estado
+EXP-BI-01;Gabriel Tuesta Angel Fabian;BI;;N1;C2;1;Duracion ETL;;ms;v1.0;;
+EXP-BD-01;Gabriel Tuesta Angel Fabian;Big Data;;N1;C3;1;Duracion RESTORE;;s;v1.0;Serverless;
+EXP-BI-02;Bonifacio Rosales David Gonzalo;BI;;N1;C2;1;Tiempo KPI Data Mart;;ms;v1.0;;
+EXP-BI-02;Bonifacio Rosales David Gonzalo;BI;;N1;Power BI;1;Tiempo visual Power BI;;ms;v1.0;;
+EXP-BD-02;Bonifacio Rosales David Gonzalo;Big Data;;N1;C3;1;KPI coincidentes;;KPI;v1.0;Serverless;
+EXP-BI-03;Príncipe Altamirano Oscar Sebastian;BI;;N1;C2;1;Incidencias;;registros;v1.0;;
+EXP-BD-03;Príncipe Altamirano Oscar Sebastian;Big Data;;N1;C3;1;Errores detectados;;registros;v1.0;Serverless;
+EXP-BI-04;Portugal Goycochea Esperanza Jasmine;BI;;N1;C1;1;Tiempo Q1;;ms;v1.0;;
+EXP-BI-04;Portugal Goycochea Esperanza Jasmine;BI;;N1;C2;1;Tiempo Q1;;ms;v1.0;;
+EXP-BD-04;Portugal Goycochea Esperanza Jasmine;Big Data;;N1;C3;1;Tiempo calculo financiero;;s;v1.0;Serverless;
+EXP-BI-05;Mas Checan Segundo Manuel;BI;;N1;C2;1;Tiempo de carga;;ms;v1.0;;
+EXP-BD-05;Mas Checan Segundo Manuel;Big Data;;N1;C3;1;Tiempo transformacion;;s;v1.0;Serverless;
