@@ -2,7 +2,7 @@
 
 **Responsable:** Equipo
 
-**Ubicación:** [`registro_ejecuciones.md`](../../Resultados%20de%20experimentaci%C3%B3n/registro_ejecuciones.md) y [`rendimiento_bigdata_N1_N2_N3.csv`](../../Resultados%20de%20experimentaci%C3%B3n/resultados/rendimiento_bigdata_N1_N2_N3.csv).
+**Ubicación:** [`registro_ejecuciones.md`](../../Resultados%20de%20experimentacion/registro_ejecuciones.md) y [`rendimiento_bigdata_N1_N2_N3.csv`](../../Resultados%20de%20experimentacion/resultados/rendimiento_bigdata_N1_N2_N3.csv).
 
 | Archivo | Captura |
 |---|---|
