@@ -39,16 +39,16 @@ Los datos sintéticos se generan por replicación determinista (clave `ID origin
 
 | Código | Integrante | Experimento | Hipótesis | Escenario | Archivos |
 |---|---|---|---|---|---|
-| EXP-BI-01 | Gabriel Tuesta | Idempotencia del proceso ETL | H5 | N1 | [Carpeta](../Experimentación%20-%20Gabriel%20Tuesta/BI/) · [Ficha](../Experimentación%20-%20Gabriel%20Tuesta/BI/README.md) |
-| EXP-BD-01 | Gabriel Tuesta | Recuperación de tablas Delta | H6 | N1, copia de prueba | [Carpeta](../Experimentación%20-%20Gabriel%20Tuesta/BigData/) · [Ficha](../Experimentación%20-%20Gabriel%20Tuesta/BigData/README.md) |
-| EXP-BI-02 | David Bonifacio | Exactitud y rendimiento de indicadores en Power BI | H1 y H2 | N1 | [Carpeta](../Experimentación%20-%20David%20Bonifacio/BI/) · [Ficha](../Experimentación%20-%20David%20Bonifacio/BI/README.md) |
-| EXP-BD-02 | David Bonifacio | Conciliación de indicadores en Databricks | H1 | N1 | [Carpeta](../Experimentación%20-%20David%20Bonifacio/BigData/) · [Ficha](../Experimentación%20-%20David%20Bonifacio/BigData/README.md) |
-| EXP-BI-03 | Oscar Príncipe | Validación de calidad e integridad del datamart | H1 y H6 | N1 | [Carpeta](../Experimentación%20-%20Oscar%20Príncipe/BI/) · [Ficha](../Experimentación%20-%20Oscar%20Príncipe/BI/README.md) |
-| EXP-BD-03 | Oscar Príncipe | Detección de inconsistencias mediante PySpark | H6 | N1 | [Carpeta](../Experimentación%20-%20Oscar%20Príncipe/BigData/) · [Ficha](../Experimentación%20-%20Oscar%20Príncipe/BigData/README.md) |
-| EXP-BI-04 | Esperanza Portugal | Comparación del rendimiento OLTP y datamart | H2 | N1, C1 y C2 | [Carpeta](../Experimentación%20-%20Esperanza%20Portugal/BI/) · [Ficha](../Experimentación%20-%20Esperanza%20Portugal/BI/README.md) |
-| EXP-BD-04 | Esperanza Portugal | Escalabilidad del procesamiento mediante Apache Spark | H3 y H4 | N1, N2 y N3 | [Carpeta](../Experimentación%20-%20Esperanza%20Portugal/BigData/) · [Ficha](../Experimentación%20-%20Esperanza%20Portugal/BigData/README.md) |
-| EXP-BI-05 | Segundo Mas | Escalabilidad del modelo dimensional | H4 | N1, N2 y N3 | [Carpeta](../Experimentación%20-%20Segundo%20Mas/BI/) · [Ficha](../Experimentación%20-%20Segundo%20Mas/BI/README.md) |
-| EXP-BD-05 | Segundo Mas | Rendimiento e idempotencia de la transformación y persistencia | H3 y H5 | N1 | [Carpeta](../Experimentación%20-%20Segundo%20Mas/BigData/) · [Ficha](../Experimentación%20-%20Segundo%20Mas/BigData/README.md) |
+| EXP-BI-01 | Gabriel Tuesta | Idempotencia del proceso ETL | H5 | N1 | [Carpeta](../Experimentacion%20-%20Gabriel%20Tuesta/BI/) · [Ficha](../Experimentacion%20-%20Gabriel%20Tuesta/BI/README.md) |
+| EXP-BD-01 | Gabriel Tuesta | Recuperación de tablas Delta | H6 | N1, copia de prueba | [Carpeta](../Experimentacion%20-%20Gabriel%20Tuesta/BigData/) · [Ficha](../Experimentacion%20-%20Gabriel%20Tuesta/BigData/README.md) |
+| EXP-BI-02 | David Bonifacio | Exactitud y rendimiento de indicadores en Power BI | H1 y H2 | N1 | [Carpeta](../Experimentacion%20-%20David%20Bonifacio/BI/) · [Ficha](../Experimentacion%20-%20David%20Bonifacio/BI/README.md) |
+| EXP-BD-02 | David Bonifacio | Conciliación de indicadores en Databricks | H1 | N1 | [Carpeta](../Experimentacion%20-%20David%20Bonifacio/BigData/) · [Ficha](../Experimentacion%20-%20David%20Bonifacio/BigData/README.md) |
+| EXP-BI-03 | Oscar Príncipe | Validación de calidad e integridad del datamart | H1 y H6 | N1 | [Carpeta](../Experimentacion%20-%20Oscar%20Principe/BI/) · [Ficha](../Experimentacion%20-%20Oscar%20Principe/BI/README.md) |
+| EXP-BD-03 | Oscar Príncipe | Detección de inconsistencias mediante PySpark | H6 | N1 | [Carpeta](../Experimentacion%20-%20Oscar%20Principe/BigData/) · [Ficha](../Experimentacion%20-%20Oscar%20Principe/BigData/README.md) |
+| EXP-BI-04 | Esperanza Portugal | Comparación del rendimiento OLTP y datamart | H2 | N1, C1 y C2 | [Carpeta](../Experimentacion%20-%20Esperanza%20Portugal/BI/) · [Ficha](../Experimentacion%20-%20Esperanza%20Portugal/BI/README.md) |
+| EXP-BD-04 | Esperanza Portugal | Escalabilidad del procesamiento mediante Apache Spark | H3 y H4 | N1, N2 y N3 | [Carpeta](../Experimentacion%20-%20Esperanza%20Portugal/BigData/) · [Ficha](../Experimentacion%20-%20Esperanza%20Portugal/BigData/README.md) |
+| EXP-BI-05 | Segundo Mas | Escalabilidad del modelo dimensional | H4 | N1, N2 y N3 | [Carpeta](../Experimentacion%20-%20Segundo%20Mas/BI/) · [Ficha](../Experimentacion%20-%20Segundo%20Mas/BI/README.md) |
+| EXP-BD-05 | Segundo Mas | Rendimiento e idempotencia de la transformación y persistencia | H3 y H5 | N1 | [Carpeta](../Experimentacion%20-%20Segundo%20Mas/BigData/) · [Ficha](../Experimentacion%20-%20Segundo%20Mas/BigData/README.md) |
 
 ## Cómo se ejecuta cada experimento
 
