@@ -51,12 +51,12 @@ Proyecto-Ferreteria-BI/
 │   ├── tablas_delta_resultados/               Tablas Delta en CSV (dataset procesado)
 │   ├── consultas_ferreteria_simple.sql · job_config.json
 │   └── capturas/                              Cada etapa del notebook y dashboards
-├── Experimentación - Gabriel Tuesta/          BI/ (scripts 00 a 09) · BigData/ (notebooks 00 a 04)
-├── Experimentación - David Bonifacio/
-├── Experimentación - Oscar Príncipe/
-├── Experimentación - Esperanza Portugal/
-├── Experimentación - Segundo Mas/
-├── Resultados de experimentación/             Matriz, registro RUN-01 a RUN-06, resultados y hoja de métricas
+├── Experimentacion - Gabriel Tuesta/          BI/ (scripts 00 a 09) · BigData/ (notebooks 00 a 04)
+├── Experimentacion - David Bonifacio/
+├── Experimentacion - Oscar Principe/
+├── Experimentacion - Esperanza Portugal/
+├── Experimentacion - Segundo Mas/
+├── Resultados de experimentacion/             Matriz, registro RUN-01 a RUN-06, resultados y hoja de métricas
 ├── Evidencias/                                E-01 a E-16
 ├── CHANGELOG.md · CONTRIBUCIONES.md · LICENSE
 └── README.md
@@ -122,7 +122,7 @@ Los once indicadores coinciden entre SQL Server, Power BI y Databricks (diferenc
 
 ## 8. Experimentación
 
-Diez experimentos (uno BI y uno Big Data por integrante). Matriz y registro de ejecuciones: [`Resultados de experimentación/`](Resultados%20de%20experimentaci%C3%B3n/README.md).
+Diez experimentos (uno BI y uno Big Data por integrante). Matriz y registro de ejecuciones: [`Resultados de experimentación/`](Resultados%20de%20experimentacion/README.md).
 
 ## 9. Evidencias
 
